@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Safebox secrets",
+    "description": "Manage local account passwords, API tokens, and secret text in Settings; the agent receives references, never secret values."
+  }
+}

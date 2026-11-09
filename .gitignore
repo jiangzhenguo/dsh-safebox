@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Generated output
+coverage/
+dist/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.credentials.yaml
+.credentials*.yaml
+
+# Local DSH-generated plugin copies
+.dsh-created-plugins/
+
+# Logs and OS files
+*.log
+.DS_Store

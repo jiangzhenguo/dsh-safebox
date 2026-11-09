@@ -1,0 +1,13 @@
+[
+  {
+    "insert": [
+      {
+        "id": "safebox",
+        "name": "@local/dsh-safebox",
+        "config": {
+          "items": []
+        }
+      }
+    ]
+  }
+]

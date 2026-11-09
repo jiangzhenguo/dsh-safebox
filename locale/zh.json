@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Safebox 密钥管理",
+    "description": "在设置中管理本机账号密码、API Token 和加密文本；Agent 只能读取密钥引用，不能读取秘密值。"
+  }
+}
