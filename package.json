@@ -1,7 +1,7 @@
 {
-  "name": "@local/dsh-safebox",
+  "name": "@jiangzhenguo/dsh-safebox",
   "version": "1.0.1",
-  "private": true,
+  "license": "MIT",
   "description": "A DSH settings panel for local secret metadata and agent-safe references",
   "type": "module",
   "packageManager": "pnpm@11.28.5",
@@ -35,7 +35,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "check": "node --check index.js && node --check client.js && node scripts/verify.mjs",

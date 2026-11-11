@@ -20,7 +20,7 @@ for (const locale of ['en', 'zh']) {
   }
 }
 
-if (pkg.name !== '@local/dsh-safebox') throw new Error('Unexpected package name')
+if (pkg.name !== '@jiangzhenguo/dsh-safebox') throw new Error('Unexpected package name')
 if (!pkg.keywords?.includes('dsh-plugin')) throw new Error('Missing required dsh-plugin keyword')
 if (pkg.repository?.url !== 'git+https://github.com/jiangzhenguo/dsh-safebox.git') {
   throw new Error('Repository URL does not match the GitHub project')
@@ -29,10 +29,10 @@ if (!pkg.engines?.dsh) throw new Error('Missing DSH compatibility declaration')
 if (pkg.dependencies?.['@deepseek-ai/dsh-tools']) throw new Error('Unresolved dsh-tools dependency returned')
 if (pkg.dsh?.bundle?.patch !== './cordis.patch.yml') throw new Error('Invalid bundle patch declaration')
 if (pkg.exports?.['./client'] !== './client.js') throw new Error('Invalid client export')
-if (!patch.includes('"id": "safebox"') || !patch.includes('"name": "@local/dsh-safebox"')) {
+if (!patch.includes('"id": "safebox"') || !patch.includes('"name": "@jiangzhenguo/dsh-safebox"')) {
   throw new Error('Bundle identity does not match package.json')
 }
-if (!client.includes("id: '@local/dsh-safebox'") || !client.includes("const ENTRY_ID = 'safebox'")) {
+if (!client.includes("id: '@jiangzhenguo/dsh-safebox'") || !client.includes("const ENTRY_ID = 'safebox'")) {
   throw new Error('Client identity does not match the bundle')
 }
 if (statSync('icon.svg').size > 256 * 1024) throw new Error('Plugin icon exceeds 256 KiB')

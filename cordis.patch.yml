@@ -3,7 +3,7 @@
     "insert": [
       {
         "id": "safebox",
-        "name": "@local/dsh-safebox",
+        "name": "@jiangzhenguo/dsh-safebox",
         "config": {
           "items": []
         }

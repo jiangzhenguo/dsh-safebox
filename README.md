@@ -74,8 +74,16 @@ pnpm run verify
 
 `kind` 支持 `account`、`api-token`、`secret-text`。单次最多 100 条、文件最大 1 MB。请只使用测试数据验证，不要提交真实导入文件。
 
-## 发布到 GitHub
+## npm 包
 
-项目不需要构建即可使用。推送前运行 `pnpm run verify`，并确认没有真实凭据、`.env`、凭据 YAML 或 `node_modules` 被提交。
+公开包名为 `@jiangzhenguo/dsh-safebox`。支持 CLI 的 DSH Profile 可以安装：
 
-当前未指定开源许可证；公开仓库前请根据实际需要添加 `LICENSE`。
+```bash
+dsh plugin --profile web add @jiangzhenguo/dsh-safebox
+```
+
+DSH Desktop 请使用应用内的插件管理器安装。发布前运行 `pnpm run verify`，并确认没有真实凭据、`.env`、凭据 YAML 或 `node_modules` 被提交。
+
+## 许可证
+
+本项目使用 [MIT License](LICENSE)。

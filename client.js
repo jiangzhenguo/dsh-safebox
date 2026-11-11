@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-safebox',
+  id: '@jiangzhenguo/dsh-safebox',
   factory(require) {
     const React = require('react')
     const h = React.createElement
