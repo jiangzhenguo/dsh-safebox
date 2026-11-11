@@ -20,15 +20,27 @@ Safebox 防止秘密通过插件配置、页面、Agent 工具结果进入聊天
 
 - DSH（当前验证版本：`0.2.2-rc.1`）
 - Node.js 20+
-- pnpm 11+
+- pnpm 11+（仅源码开发需要）
 
-安装依赖：
+### 通过 npm 安装（推荐）
 
 ```bash
+dsh plugin --profile web add @jiangzhenguo/dsh-safebox
+```
+
+如果使用其他 CLI Profile，将命令中的 `web` 替换为对应 Profile 名称。DSH Desktop 请使用应用内的插件管理器搜索并安装 `@jiangzhenguo/dsh-safebox`。
+
+安装成功后，打开 **设置 → Safebox 密钥管理**。
+
+### 从源码安装
+
+```bash
+git clone https://github.com/jiangzhenguo/dsh-safebox.git
+cd dsh-safebox
 pnpm install --ignore-scripts
 ```
 
-在 DSH 插件管理中选择安装本地 Bundle，并选择本项目根目录。安装成功后，打开 **设置 → Safebox 密钥管理**。
+在 DSH 插件管理中选择安装本地 Bundle，并选择本项目根目录。
 
 ## 开发验证
 
@@ -74,15 +86,9 @@ pnpm run verify
 
 `kind` 支持 `account`、`api-token`、`secret-text`。单次最多 100 条、文件最大 1 MB。请只使用测试数据验证，不要提交真实导入文件。
 
-## npm 包
+## 发布前检查
 
-公开包名为 `@jiangzhenguo/dsh-safebox`。支持 CLI 的 DSH Profile 可以安装：
-
-```bash
-dsh plugin --profile web add @jiangzhenguo/dsh-safebox
-```
-
-DSH Desktop 请使用应用内的插件管理器安装。发布前运行 `pnpm run verify`，并确认没有真实凭据、`.env`、凭据 YAML 或 `node_modules` 被提交。
+运行 `pnpm run verify`，并确认没有真实凭据、`.env`、凭据 YAML 或 `node_modules` 被提交。
 
 ## 许可证
 
