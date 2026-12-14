@@ -54,7 +54,7 @@ test('safebox_list returns only allowlisted metadata', async () => {
   const tool = tools.get('safebox_list')
 
   assert.ok(tool)
-  assert.equal(tool.parameters && Object.keys(tool.parameters).length, 0)
+  assert.deepEqual(tool.parameters, { type: 'object', properties: {}, additionalProperties: false })
   assert.equal(settings.length, 1)
 
   const result = await tool.execute()

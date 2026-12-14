@@ -69,7 +69,7 @@ export function apply(ctx, config) {
   ctx.effect(() => ctx.tools.register({
     name: 'safebox_list',
     description: 'List Safebox secret references and their user-confirmed usage targets. Returns metadata only, never secret values. Creating or importing secrets and adding usage targets are user-only actions in Settings.',
-    parameters: {},
+    parameters: { type: 'object', properties: {}, additionalProperties: false },
     output,
     execute: () => Promise.resolve({
       items: config.items.get().map(publicItem),
