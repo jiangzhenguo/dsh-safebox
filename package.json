@@ -1,13 +1,13 @@
 {
   "name": "@jiangzhenguo/dsh-safebox",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "license": "MIT",
   "description": "A DSH settings panel for local secret metadata and agent-safe references",
   "type": "module",
   "packageManager": "pnpm@11.28.5",
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+    "dsh": ">=0.2.2-rc.1 <0.5.0-0"
   },
   "keywords": [
     "dsh",

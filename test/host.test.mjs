@@ -77,4 +77,6 @@ test('client has no credential read or reveal operation', () => {
   const client = readFileSync(new URL('../client.js', import.meta.url), 'utf8')
   assert.equal(/remote\.credentials\.(?:resolve|read|get|reveal)\b/.test(client), false)
   assert.equal(client.includes("ctx.slots.inject('settings.section'"), true)
+  assert.equal(client.includes("'remote:credentials'"), true)
+  assert.equal(client.includes("'remote.credentials'"), false)
 })
